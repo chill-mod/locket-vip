@@ -78,13 +78,13 @@
 		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>Hồ sơ chuyên dụng mở khóa tính năng Locket Gold</string>
+	<string>Chill Vip Locket Gold</string>
 	<key>PayloadDisplayName</key>
-	<string>Locket Gold Exclusive VIP</string>
+	<string>Locket Gold VIP</string>
 	<key>PayloadIdentifier</key>
 	<string>com.locketgold.exclusive.config</string>
 	<key>PayloadOrganization</key>
-	<string>Locket Gold Team</string>
+	<string>t.me/share_ioss</string>
 	<key>PayloadRemovalDisallowed</key>
 	<false/>
 	<key>PayloadType</key>
